@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F9FAFB;
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom Scrollbar for Categories */
+.no-scrollbar::-webkit-scrollbar {
+  height: 6px;
+}
+
+.no-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.no-scrollbar::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  /* Gray-300 for neutral look */
+  border-radius: 10px;
+}
+
+.no-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+  /* Gray-400 */
+}
